@@ -7,7 +7,8 @@
 Sistem *photobooth* berbasis **Raspberry Pi 5** yang menggabungkan kamera **OV5647**, layar **OLED I2C**, klasifikasi ekspresi lokal (`scikit-learn` / `joblib`), dan antarmuka web **Flask** untuk menghasilkan kolase struk (*receipt photo strip*) secara mandiri di jaringan lokal.
 
 ## Dokumentasi & Laporan
-- **Laporan Kerja (PDF):** [Unduh / Lihat Laporan UAS PDF](ISI_LINK_PDF_LAPORAN_DI_SINI) *(unggah ke GitHub Releases atau penyimpanan yang dapat diakses penilai)*
+- **Laporan Kerja (PDF):** [Unduh / Lihat Laporan UAS PDF](ISI_LINK_PDF_LAPORAN_DI_SINI) 
+- **Log (.csv):** [Unduh / Lihat Log_server_retro_cam.csv](https://github.com/fruteafrezze/retro-cam-caption-photobooth/blob/main/docs/log_server_retro_cam.csv) 
 - **Catatan:** Saat ini *mapping* caption di aplikasi web dan struk menggunakan:
   - `happy` $\rightarrow$ `"keep on smile!"`
   - `sad` $\rightarrow$ `"why so sad?"`
