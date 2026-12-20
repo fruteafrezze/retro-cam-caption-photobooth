@@ -2,7 +2,7 @@
   <img src="code/src/web/static/asset/Retro-Cam_Logo.jpeg" alt="Retro-Cam Logo" width="240" />
 </p>
 
-# Retro Caption Cam — Kamera Mini OLED & Web Photobooth
+# Retro Cam Caption Photobooth — Kamera Mini OLED & Web Photobooth
 
 Sistem *photobooth* berbasis **Raspberry Pi 5** yang menggabungkan kamera **OV5647**, layar **OLED I2C**, klasifikasi ekspresi lokal (`scikit-learn` / `joblib`), dan antarmuka web **Flask** untuk menghasilkan kolase struk (*receipt photo strip*) secara mandiri di jaringan lokal.
 
