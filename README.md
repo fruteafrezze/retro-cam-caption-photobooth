@@ -1,13 +1,13 @@
+# Retro Cam Caption Photobooth — Kamera Mini OLED & Web Photobooth
+
 <p align="center">
   <img src="code/src/web/static/asset/Retro-Cam_Logo.jpeg" alt="Retro-Cam Logo" width="240" />
 </p>
 
-# Retro Cam Caption Photobooth — Kamera Mini OLED & Web Photobooth
-
 Sistem *photobooth* berbasis **Raspberry Pi 5** yang menggabungkan kamera **OV5647**, layar **OLED I2C**, klasifikasi ekspresi lokal (`scikit-learn` / `joblib`), dan antarmuka web **Flask** untuk menghasilkan kolase struk (*receipt photo strip*) secara mandiri di jaringan lokal.
 
 ## Dokumentasi & Laporan
-- **Laporan Kerja (PDF):** [Unduh / Lihat Laporan UAS PDF](ISI_LINK_PDF_LAPORAN_DI_SINI) 
+- **Laporan Kerja (PDF):** [Unduh / Lihat Laporan UAS PDF](https://github.com/fruteafrezze/retro-cam-caption-photobooth/blob/main/docs/Laporan_UAS_Embedded.pdf) 
 - **Log (.csv):** [Unduh / Lihat Log_server_retro_cam.csv](https://github.com/fruteafrezze/retro-cam-caption-photobooth/blob/main/docs/log_server_retro_cam.csv) 
 - **Catatan:** Saat ini *mapping* caption di aplikasi web dan struk menggunakan:
   - `happy` $\rightarrow$ `"keep on smile!"`
